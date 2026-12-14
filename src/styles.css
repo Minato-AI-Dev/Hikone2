@@ -57,3 +57,60 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #70
 .history-page .history-item p { margin:4px 0; }
 
 .qr-result-value{padding:18px;background:#f7f4ed;border:1px solid #e3ddd1;border-radius:15px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:280px;overflow:auto;text-align:left;font-size:14px;line-height:1.7}
+
+
+/* Visitor-first design: readable in daylight, with time and destination first. */
+:root{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;color:#202925;background:#fff;--ink:#202925;--accent:#245b48;--line:#d5ddd8;--surface:#f2f5f3}
+body{background:#fff}
+.app{max-width:720px;padding-inline:20px}
+.top{height:60px;border-bottom:1px solid var(--line)}
+.brand{color:var(--ink);padding:8px 0;font-size:19px;letter-spacing:.02em}
+main{padding:24px 0 32px}
+section{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0}
+.cardless{padding:8px 0 0}
+h1,h2{font-family:inherit;letter-spacing:.01em;font-weight:750}
+h1,.consent-intro h1{font-size:clamp(27px,6vw,36px);line-height:1.45;margin:8px 0 16px}
+h2{font-size:clamp(23px,5vw,30px);line-height:1.45;margin:8px 0 20px}
+h3{line-height:1.45}
+p{line-height:1.75}
+.eyebrow{letter-spacing:.03em;color:#53645b;font-size:13px}
+.hero>.eyebrow{display:none}
+.hero>p:not(.eyebrow){max-width:36em}
+.primary,.secondary,.choice,.exp-card,.anchor,.link{border-radius:6px;min-height:48px;padding:13px 16px}
+.primary{background:var(--accent);border-color:var(--accent)}
+.secondary,.choice,.exp-card{background:#fff;border-color:#aebdb4;color:var(--ink)}
+.primary span,.secondary span{opacity:1;font-size:13px;line-height:1.5}
+.link{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.full-journey-choices{gap:0;margin-top:30px;border-top:1px solid var(--line)}
+.full-journey-choices .secondary{position:relative;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:15px 32px 15px 0;min-height:64px}
+.full-journey-choices .secondary::after{content:"›";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--accent)}
+.choice-grid{gap:8px;margin:16px 0 24px}
+.choice.active{background:var(--surface);border:2px solid var(--accent);padding:12px 15px;color:var(--accent)}
+.progress{height:4px;border-radius:0;background:var(--line)}
+.progress span{background:var(--accent)}
+.muted,.note,.research-details,.research-settings{color:#526058}
+.cards,.catalog-grid{gap:0}
+.result-card,.catalog-item{border:0;border-bottom:1px solid var(--line);border-radius:0;background:#fff;overflow:visible;padding:18px 0}
+.result-card>.exp-card{padding:0;background:transparent;min-height:48px}
+.result-card>h3,.result-card>p{margin-inline:0}
+.result-map-link,.catalog-map-link{border:1px solid #aebdb4;border-radius:6px;background:#fff;color:var(--accent);margin-top:10px;min-height:48px}
+.result-card .story-source{padding:9px 0;background:transparent}
+.route-context,.reason-box,.mission,.experience-line,.route-result,.ai-summary,.gps-notice,.strict-empty,.checkpoint-box{border-radius:6px}
+.route-context,.reason-box,.mission,.experience-line,.route-result,.ai-summary{background:var(--surface)}
+.experience-line{padding:0;background:transparent}
+.pill,.selected-tags span,.catalog-tags span{border-radius:3px;background:var(--surface);color:#43554b}
+.detour-badge,.detail-detour,.time-summary{color:var(--accent)}
+.detour-badge strong{font-size:28px}
+.time-summary{border-color:var(--line)}
+.catalog-filter,.catalog-search,.ai-input,.ai-examples button,.ai-status,.qr-fallback,.qr-fallback input,.qr-result-value{border-radius:6px}
+.catalog-filter.active{background:var(--accent);border-color:var(--accent)}
+.catalog-item h3{font-size:19px}
+.catalog-unverified{border-radius:3px}
+.catalog-desc,.catalog-category{font-size:14px}
+.consent-options .secondary{border-color:#82978a;background:#fff;color:var(--ink)}
+.consent-options .secondary:hover,.secondary:hover,.choice:hover{background:var(--surface)}
+nav{background:#fff;backdrop-filter:none;border-color:var(--line)}
+.film-recommendations{margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #245b48;outline-offset:3px}
+@media(min-width:640px){.app{padding-inline:32px}.catalog-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
