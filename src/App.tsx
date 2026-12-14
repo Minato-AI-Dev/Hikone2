@@ -110,11 +110,11 @@ export default function App(){
    </section>:<>
    {screen==='home'&&<section className="hero cardless">
     <p className="eyebrow">次の彦根</p>
-    <h1>あと少し、<br/>彦根に寄り道しませんか？</h1>
-    <p>今いる場所と残り時間に合わせて、おすすめの寄り道を提案します。</p>
-    <button className="primary" onClick={beginQuestions}>寄り道を探す<span>6つの質問に答えるだけ</span></button>
+    <h1>彦根で、<br/>あと何分歩けますか？</h1>
+    <p>今いる場所と帰る場所、残り時間から、途中で立ち寄れる場所を探します。</p>
+    <button className="primary" onClick={beginQuestions}>寄り道を探す<span>残り時間・出発地・帰る場所などを選ぶ</span></button>
     <div className="full-journey-choices" aria-label="ほかの探し方">
-     <button className="secondary" onClick={()=>{track('hikone_ai_opened');setScreen('ai')}}>AIに相談する<span>今の希望を文章で伝える（クラウドAIは任意）</span></button>
+     <button className="secondary" onClick={()=>{track('hikone_ai_opened');setScreen('ai')}}>AIに相談する<span>行きたい場所や希望を文章で入力（クラウドAIは任意）</span></button>
      <button className="secondary" onClick={()=>setScreen('catalog')}>場所から探す<span>営業時間が未確認の候補も含めて探す</span></button>
      <button className="secondary" onClick={openQr}>QRコードを読み取る<span>QRの内容をカメラで確認する</span></button>
      <button className="secondary" onClick={()=>setScreen('history')}>旅の記録を見る<span>この端末に残した寄り道の履歴</span></button>
