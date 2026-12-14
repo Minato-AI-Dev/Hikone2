@@ -57,3 +57,100 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #70
 .history-page .history-item p { margin:4px 0; }
 
 .qr-result-value{padding:18px;background:#f7f4ed;border:1px solid #e3ddd1;border-radius:15px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:280px;overflow:auto;text-align:left;font-size:14px;line-height:1.7}
+
+
+/* Visitor-first design: readable in daylight, with time and destination first. */
+:root{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;color:#202925;background:#fff;--ink:#202925;--accent:#245b48;--line:#d5ddd8;--surface:#f2f5f3}
+body{background:#fff}
+.app{max-width:720px;padding-inline:20px}
+.top{height:60px;border-bottom:1px solid var(--line)}
+.brand{color:var(--ink);padding:8px 0;font-size:19px;letter-spacing:.02em}
+main{padding:24px 0 32px}
+section{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0}
+.cardless{padding:8px 0 0}
+h1,h2{font-family:inherit;letter-spacing:.01em;font-weight:750}
+h1,.consent-intro h1{font-size:clamp(27px,6vw,36px);line-height:1.45;margin:8px 0 16px}
+h2{font-size:clamp(23px,5vw,30px);line-height:1.45;margin:8px 0 20px}
+h3{line-height:1.45}
+p{line-height:1.75}
+.eyebrow{letter-spacing:.03em;color:#53645b;font-size:13px}
+.hero>.eyebrow{display:none}
+.hero>p:not(.eyebrow){max-width:36em}
+.primary,.secondary,.choice,.exp-card,.anchor,.link{border-radius:6px;min-height:48px;padding:13px 16px}
+.primary{background:var(--accent);border-color:var(--accent)}
+.secondary,.choice,.exp-card{background:#fff;border-color:#aebdb4;color:var(--ink)}
+.primary span,.secondary span{opacity:1;font-size:13px;line-height:1.5}
+.link{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.full-journey-choices{gap:0;margin-top:30px;border-top:1px solid var(--line)}
+.full-journey-choices .secondary{position:relative;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:15px 32px 15px 0;min-height:64px}
+.full-journey-choices .secondary::after{content:"›";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--accent)}
+.choice-grid{gap:8px;margin:16px 0 24px}
+.choice.active{background:var(--surface);border:2px solid var(--accent);padding:12px 15px;color:var(--accent)}
+.progress{height:4px;border-radius:0;background:var(--line)}
+.progress span{background:var(--accent)}
+.muted,.note,.research-details,.research-settings{color:#526058}
+.cards,.catalog-grid{gap:0}
+.result-card,.catalog-item{border:0;border-bottom:1px solid var(--line);border-radius:0;background:#fff;overflow:visible;padding:18px 0}
+.result-card>.exp-card{padding:0;background:transparent;min-height:48px}
+.result-card>h3,.result-card>p{margin-inline:0}
+.result-map-link,.catalog-map-link{border:1px solid #aebdb4;border-radius:6px;background:#fff;color:var(--accent);margin-top:10px;min-height:48px}
+.result-card .story-source{padding:9px 0;background:transparent}
+.route-context,.reason-box,.mission,.experience-line,.route-result,.ai-summary,.gps-notice,.strict-empty,.checkpoint-box{border-radius:6px}
+.route-context,.reason-box,.mission,.experience-line,.route-result,.ai-summary{background:var(--surface)}
+.experience-line{padding:0;background:transparent}
+.pill,.selected-tags span,.catalog-tags span{border-radius:3px;background:var(--surface);color:#43554b}
+.detour-badge,.detail-detour,.time-summary{color:var(--accent)}
+.detour-badge strong{font-size:28px}
+.time-summary{border-color:var(--line)}
+.catalog-filter,.catalog-search,.ai-input,.ai-examples button,.ai-status,.qr-fallback,.qr-fallback input,.qr-result-value{border-radius:6px}
+.catalog-filter.active{background:var(--accent);border-color:var(--accent)}
+.catalog-item h3{font-size:19px}
+.catalog-unverified{border-radius:3px}
+.catalog-desc,.catalog-category{font-size:14px}
+.consent-options .secondary{border-color:#82978a;background:#fff;color:var(--ink)}
+.consent-options .secondary:hover,.secondary:hover,.choice:hover{background:var(--surface)}
+nav{background:#fff;backdrop-filter:none;border-color:var(--line)}
+.film-recommendations{margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #245b48;outline-offset:3px}
+@media(min-width:640px){.app{padding-inline:32px}.catalog-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* Hikone editorial identity — crimson, ivory, ink and Japanese typography. */
+:root{--accent:#a60920;--ink:#27221e;--line:#d9cbb9;--surface:#f7f0e5;--paper:#fffaf0;--gold:#e6c36b;color:var(--ink);background:var(--accent)}
+body{background:var(--accent)}
+.app{max-width:760px;padding:0 20px 32px;background:transparent}
+.top{height:86px;border-bottom:1px solid #e6c36b;background:transparent}
+.brand{font-family:"Yuji Syuku","Noto Serif JP","Yu Mincho",serif;font-size:clamp(30px,7vw,42px);font-weight:400;letter-spacing:.07em;color:#fffaf0}
+main{padding:20px 0 24px}
+main>section{background:var(--paper);padding:24px 18px;border-radius:0;border-top:3px solid var(--gold)}
+main>section.hero{padding:0 0 24px;background:transparent;color:#fffaf0;border:0}
+.hero h1{font-family:"Yuji Syuku","Noto Serif JP","Yu Mincho",serif;font-size:clamp(36px,9vw,60px);font-weight:400;line-height:1.3;letter-spacing:.055em;margin:24px 0 10px}
+h1,h2,h3{font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif}
+h1,h2{font-weight:700}
+.hero>p:not(.eyebrow){font-family:"Klee One","Noto Serif JP",serif;font-size:17px;color:#fffaf0;margin:0 0 22px}
+.hikone-photo{margin:0;position:relative;border:1px solid var(--gold);padding:5px;background:#7d0a18}
+.hikone-photo[hidden]{display:none}
+.hikone-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 48%}
+.hikone-photo figcaption{font-family:"Klee One",serif;color:#fffaf0;padding:6px 4px 2px;font-size:13px;text-align:right}
+.hero:after{content:"";display:block;height:72px;margin-top:26px;border-block:1px solid var(--gold);background:#a60920 url("/images/fan-pattern.webp") center 47%/cover no-repeat}
+.hero .primary{background:#fffaf0;color:#8e081a;border:1px solid #e6c36b;border-radius:0;font-family:"Noto Serif JP",serif;font-size:21px;text-align:center;padding:18px}
+.primary{background:#a60920;border-color:#a60920;border-radius:3px}
+.secondary,.choice,.exp-card,.result-map-link,.catalog-map-link{border-radius:3px;border-color:#bcae9f}
+.full-journey-choices{border-color:#e6c36b}
+.full-journey-choices .secondary{background:transparent;color:#fffaf0;border-color:#df9d9f;font-family:"Noto Serif JP",serif;font-weight:700;font-size:17px;min-height:58px}
+.full-journey-choices .secondary::after{color:#f5d681}
+.full-journey-choices .secondary:hover{background:#850b1c}
+.full-journey-choices .secondary.ai-entry::after{content:"›"}
+.eyebrow{font-family:"Klee One",serif;color:#765c46}
+.detour-badge,.detail-detour,.time-summary,.reason,.result-map-link,.catalog-map-link{color:#a60920}
+.route-context,.reason-box,.mission,.experience-line,.route-result,.ai-summary{background:#f5ebdc}
+.experience-line{background:transparent}
+.result-card,.catalog-item,.result-card>.exp-card{background:transparent}
+.choice.active{border-color:#a60920;background:#faede9;color:#8e081a}
+.progress span,.catalog-filter.active{background:#a60920}
+.catalog-filter.active{border-color:#a60920}
+footer.note,.app>.research-settings,.app>.research-settings .note,.app>.research-settings .link,.app>.note{color:#fffaf0}
+footer a{color:#fffaf0}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline-color:#b17c25}
+@media(min-width:640px){.app{padding-inline:32px}main>section{padding:32px}.hikone-photo img{aspect-ratio:16/10}}

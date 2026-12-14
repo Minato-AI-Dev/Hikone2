@@ -109,15 +109,15 @@ export default function App(){
     <ResearchExplanation/>
    </section>:<>
    {screen==='home'&&<section className="hero cardless">
-    <p className="eyebrow">次の彦根</p>
-    <h1>あと少し、<br/>彦根に寄り道しませんか？</h1>
-    <p>今いる場所と残り時間に合わせて、おすすめの寄り道を提案します。</p>
-    <button className="primary" onClick={beginQuestions}>寄り道を探す<span>6つの質問に答えるだけ</span></button>
+    <figure className="hikone-photo"><img src={import.meta.env.BASE_URL+'images/hikone-castle.webp'} alt="玄宮園の池越しに望む彦根城" onError={e=>{e.currentTarget.closest("figure")?.setAttribute("hidden","")}}/><figcaption>玄宮園から望む彦根城</figcaption></figure>
+    <h1>もうひと足、<br/>彦根を歩こう。</h1>
+    <p>残り時間に合わせて、彦根の寄り道を探す。</p>
+    <button className="primary" onClick={beginQuestions}>寄り道を探す</button>
     <div className="full-journey-choices" aria-label="ほかの探し方">
-     <button className="secondary" onClick={()=>{track('hikone_ai_opened');setScreen('ai')}}>AIに相談する<span>今の希望を文章で伝える（クラウドAIは任意）</span></button>
-     <button className="secondary" onClick={()=>setScreen('catalog')}>場所から探す<span>営業時間が未確認の候補も含めて探す</span></button>
-     <button className="secondary" onClick={openQr}>QRコードを読み取る<span>QRの内容をカメラで確認する</span></button>
-     <button className="secondary" onClick={()=>setScreen('history')}>旅の記録を見る<span>この端末に残した寄り道の履歴</span></button>
+     <button className="secondary" onClick={()=>{track('hikone_ai_opened');setScreen('ai')}}>AIに相談する</button>
+     <button className="secondary" onClick={()=>setScreen('catalog')}>場所から探す</button>
+     <button className="secondary" onClick={openQr}>QRコードを読み取る</button>
+     <button className="secondary" onClick={()=>setScreen('history')}>旅の記録を見る</button>
     </div>
    </section>}
 
