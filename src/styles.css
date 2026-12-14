@@ -114,3 +114,43 @@ nav{background:#fff;backdrop-filter:none;border-color:var(--line)}
 button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #245b48;outline-offset:3px}
 @media(min-width:640px){.app{padding-inline:32px}.catalog-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* Hikone editorial identity — crimson, ivory, ink and Japanese typography. */
+:root{--accent:#a60920;--ink:#27221e;--line:#d9cbb9;--surface:#f7f0e5;--paper:#fffaf0;--gold:#e6c36b;color:var(--ink);background:var(--accent)}
+body{background:var(--accent)}
+.app{max-width:760px;padding:0 20px 32px;background:transparent}
+.top{height:86px;border-bottom:1px solid #e6c36b;background:transparent}
+.brand{font-family:"Yuji Syuku","Noto Serif JP","Yu Mincho",serif;font-size:clamp(30px,7vw,42px);font-weight:400;letter-spacing:.07em;color:#fffaf0}
+main{padding:20px 0 24px}
+main>section{background:var(--paper);padding:24px 18px;border-radius:0;border-top:3px solid var(--gold)}
+main>section.hero{padding:0 0 24px;background:transparent;color:#fffaf0;border:0}
+.hero h1{font-family:"Yuji Syuku","Noto Serif JP","Yu Mincho",serif;font-size:clamp(36px,9vw,60px);font-weight:400;line-height:1.3;letter-spacing:.055em;margin:24px 0 10px}
+h1,h2,h3{font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif}
+h1,h2{font-weight:700}
+.hero>p:not(.eyebrow){font-family:"Klee One","Noto Serif JP",serif;font-size:17px;color:#fffaf0;margin:0 0 22px}
+.hikone-photo{margin:0;position:relative;border:1px solid var(--gold);padding:5px;background:#7d0a18}
+.hikone-photo[hidden]{display:none}
+.hikone-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 48%}
+.hikone-photo figcaption{font-family:"Klee One",serif;color:#fffaf0;padding:6px 4px 2px;font-size:13px;text-align:right}
+.hero:after{content:"";display:block;height:72px;margin-top:26px;border-block:1px solid var(--gold);background:#a60920 url("/images/fan-pattern.webp") center 47%/cover no-repeat}
+.hero .primary{background:#fffaf0;color:#8e081a;border:1px solid #e6c36b;border-radius:0;font-family:"Noto Serif JP",serif;font-size:21px;text-align:center;padding:18px}
+.primary{background:#a60920;border-color:#a60920;border-radius:3px}
+.secondary,.choice,.exp-card,.result-map-link,.catalog-map-link{border-radius:3px;border-color:#bcae9f}
+.full-journey-choices{border-color:#e6c36b}
+.full-journey-choices .secondary{background:transparent;color:#fffaf0;border-color:#df9d9f;font-family:"Noto Serif JP",serif;font-weight:700;font-size:17px;min-height:58px}
+.full-journey-choices .secondary::after{color:#f5d681}
+.full-journey-choices .secondary:hover{background:#850b1c}
+.full-journey-choices .secondary.ai-entry::after{content:"›"}
+.eyebrow{font-family:"Klee One",serif;color:#765c46}
+.detour-badge,.detail-detour,.time-summary,.reason,.result-map-link,.catalog-map-link{color:#a60920}
+.route-context,.reason-box,.mission,.experience-line,.route-result,.ai-summary{background:#f5ebdc}
+.experience-line{background:transparent}
+.result-card,.catalog-item,.result-card>.exp-card{background:transparent}
+.choice.active{border-color:#a60920;background:#faede9;color:#8e081a}
+.progress span,.catalog-filter.active{background:#a60920}
+.catalog-filter.active{border-color:#a60920}
+footer.note,.app>.research-settings,.app>.research-settings .note,.app>.research-settings .link,.app>.note{color:#fffaf0}
+footer a{color:#fffaf0}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline-color:#b17c25}
+@media(min-width:640px){.app{padding-inline:32px}main>section{padding:32px}.hikone-photo img{aspect-ratio:16/10}}
